@@ -164,6 +164,6 @@ async function createLocalClient(): Promise<DbLike> {
 
 - Agent Workbench（全栈 AI Agent 工作台）：<https://agent-workbench.qixin-study.workers.dev>
 - RAG 知识库问答（混合检索 + 引用溯源）：<https://rag-knowledge-base.qixin-study.workers.dev>
-- GitHub 主页（源码 + 完整 README）：<https://github.com/rwzdk>
+- GitHub 主页（源码 + 完整 README）：<https://github.com/MindOfqc>
 
 

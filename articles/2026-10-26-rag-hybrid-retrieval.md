@@ -1,6 +1,6 @@
 # 中文 RAG 检索不想只靠向量：手写 BM25 + RRF 混合检索，用 hit@3 / MRR 证明它有效
 
-> 本文所有代码来自我的开源项目 [rag-knowledge-base](https://github.com/rwzdk/rag-knowledge-base)（[线上 Demo](https://rag-knowledge-base.qixin-study.workers.dev)，零 API Key 可完整体验），检索层全部手写、零外部依赖，评估纳入 CI。
+> 本文所有代码来自我的开源项目 [rag-knowledge-base](https://github.com/MindOfqc/rag-knowledge-base)（[线上 Demo](https://rag-knowledge-base.qixin-study.workers.dev)，零 API Key 可完整体验），检索层全部手写、零外部依赖，评估纳入 CI。
 
 ## 0. 先说结论
 
@@ -133,8 +133,8 @@ it('hit@3 ≥ 0.83，MRR ≥ 0.78', () => {
 
 - 混合检索不是可选项：词项与语义是互补信号，RRF 让融合零调参
 - 评估先行：hit@k / MRR 标注集 + CI 门禁，是 RAG 项目从 Demo 到工程的分水岭
-- 全部代码可抄作业：[rag-knowledge-base](https://github.com/rwzdk/rag-knowledge-base)（Next.js 15 + Cloudflare Workers + D1 部署，[线上 Demo](https://rag-knowledge-base.qixin-study.workers.dev)）
-- 同系列：[mini-agents](https://github.com/rwzdk/mini-agents)——零依赖的 TypeScript 多智能体编排库，另一篇设计记 soon
+- 全部代码可抄作业：[rag-knowledge-base](https://github.com/MindOfqc/rag-knowledge-base)（Next.js 15 + Cloudflare Workers + D1 部署，[线上 Demo](https://rag-knowledge-base.qixin-study.workers.dev)）
+- 同系列：[mini-agents](https://github.com/MindOfqc/mini-agents)——零依赖的 TypeScript 多智能体编排库，另一篇设计记 soon
 
 ---
 

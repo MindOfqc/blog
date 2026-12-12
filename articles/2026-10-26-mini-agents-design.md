@@ -1,6 +1,6 @@
 # 零依赖写一个多智能体编排库：mini-agents 设计记
 
-> 本文所有代码来自我的开源项目 [mini-agents](https://github.com/rwzdk/mini-agents)（npm：[@ordeal/mini-agents](https://www.npmjs.com/package/@ordeal/mini-agents)）。它是零依赖的 TypeScript 多智能体编排库：Agent 循环、工具调用、pipeline / supervisor 两种编排模式，全部核心逻辑约 500 行可读源码，18 个确定性测试纳入 CI，运行时 `npm ls --prod` 是空的。
+> 本文所有代码来自我的开源项目 [mini-agents](https://github.com/MindOfqc/mini-agents)（npm：[@ordeal/mini-agents](https://www.npmjs.com/package/@ordeal/mini-agents)）。它是零依赖的 TypeScript 多智能体编排库：Agent 循环、工具调用、pipeline / supervisor 两种编排模式，全部核心逻辑约 500 行可读源码，18 个确定性测试纳入 CI，运行时 `npm ls --prod` 是空的。
 
 ## 0. 先说结论
 
@@ -208,7 +208,7 @@ Roadmap 按优先级：parallel / DAG 编排模式与循环终止条件 → 事�
 - 三个决策值得抄走：错误当结果回传（把失败降级为信息）、maxSteps 收走工具（保证永远有产出）、AsyncGenerator 事件流（消费方式交给调用方）
 - supervisor 的 delegate / finish 是注入的普通工具——结构化路由可校验、可回放，幻觉工人会被同一套错误机制纠正
 - `LlmClient` 注入 + 脚本化 Mock = Agent 代码的传统单元测试，18 个用例零网络跑 CI
-- 全部代码可抄作业：npm 包 [@ordeal/mini-agents](https://www.npmjs.com/package/@ordeal/mini-agents)、GitHub 仓库 [mini-agents](https://github.com/rwzdk/mini-agents)、更多文章见[博客首页](https://github.com/rwzdk/blog)
+- 全部代码可抄作业：npm 包 [@ordeal/mini-agents](https://www.npmjs.com/package/@ordeal/mini-agents)、GitHub 仓库 [mini-agents](https://github.com/MindOfqc/mini-agents)、更多文章见[博客首页](https://github.com/MindOfqc/blog)
 
 ---
 
